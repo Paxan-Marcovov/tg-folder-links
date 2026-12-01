@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+*.spec
+build.log
+__pycache__/
+*.session
+*.session-journal
+config.json
